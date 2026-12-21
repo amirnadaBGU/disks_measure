@@ -1,0 +1,5 @@
+diameter: 43.6 mm
+height: 2.9 mm
+water level:
+all corners 56 cm
+center 57 cm
